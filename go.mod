@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/bborbe/errors v1.7.1
-	github.com/bborbe/math v1.4.21
+	github.com/bborbe/math v1.4.22
 	github.com/onsi/ginkgo/v2 v2.33.1
 	github.com/onsi/gomega v1.44.0
 	golang.org/x/text v0.44.0
