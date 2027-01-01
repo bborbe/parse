@@ -8,6 +8,10 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
+## Unreleased
+
+- chore: update github.com/bborbe/errors to v1.7.5, github.com/bborbe/math to v1.4.24
+
 ## v1.12.12
 
 - chore: update github.com/bborbe/errors to v1.7.3, github.com/bborbe/math to v1.4.23, golang.org/x/text to v0.45.0
